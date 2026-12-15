@@ -1,0 +1,6 @@
+{
+  "name": "MahasiswaKu",
+  "description": "Aplikasi produktivitas mahasiswa untuk mengelola jadwal kuliah, tugas, catatan akademik, pelacak belajar, mode fokus Pomodoro, kalender, dan progres studi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
